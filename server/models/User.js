@@ -1,0 +1,1 @@
+const m=require('mongoose');module.exports=m.model('User',new m.Schema({email:String,role:{type:String,default:'user'}}));

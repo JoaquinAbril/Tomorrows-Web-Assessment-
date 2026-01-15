@@ -1,0 +1,1 @@
+const m=require('mongoose');module.exports=m.model('Trade',new m.Schema({asset:String,qty:Number}));

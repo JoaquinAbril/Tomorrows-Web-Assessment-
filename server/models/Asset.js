@@ -1,0 +1,1 @@
+const m=require('mongoose');module.exports=m.model('Asset',new m.Schema({symbol:String,price:Number}));
